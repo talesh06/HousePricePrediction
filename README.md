@@ -101,7 +101,7 @@ The models are evaluated using:
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
+https://github.com/talesh06/HousePricePrediction/blob/main/Housing.csv
 ```
 
 **2. Install dependencies**
